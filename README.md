@@ -8,14 +8,14 @@ Soy Citlaly Morales Viveros estudiante de la **Licenciatura en Ingeniería en Si
 
 ## Proyectos destacados
 
-| Proyecto                                                        | Descripción                                                                                                                                                                                                             | Mi participación                                                                         |
-| --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| [Tlahtolli](https://github.com/dana044/Tlahtolli)               | Videojuego de aventura, exploración y sigilo en Godot Engine 4.7: La Mulata de Córdoba, La Llorona y El Chaneque despiertan entre la neblina del olvido. [Jugar en itch.io](https://stephanieeprieto.itch.io/tlahtolli) | Desarrollo principal                                                                     |
-| [MolecuLab 3D](https://github.com/dana044/Proyecto-Interfaces)  | Laboratorio virtual de química en 3D: construye átomos y moléculas, modelo de Bohr interactivo y modo reto.                                                                                                             | Escena 3D, átomos, química y accesibilidad de la interfaz                                |
-| [ScrumFlow](https://github.com/stephanieePrieto/Proyecto-Scrum) | Plataforma de gestión de proyectos Scrum con Node.js y PostgreSQL: tableros, sprints, curso integrado y paneles por rol.                                                                                                | Aviso de privacidad, eliminación de cuentas, documentación e instalador de base de datos |
-| [Bitácora de viajes](https://github.com/Peps06/desarrollo-web)  | Aplicación web colaborativa con Spring Boot, Thymeleaf y MySQL para planear viajes en grupo.                                                                                                                            | API y frontend de gastos, barra de presupuesto y comprobantes                            |
-| Sistema de reservas de hotel                                    | Base de datos en PostgreSQL con más de 25,000 registros: roles y permisos, auditoría con triggers, respaldo y optimización de consultas.                                                                                | DML, seguridad, auditoría y consultas de optimización                                    |
-| [Web de Recetas](https://github.com/Peps06/Web-de-Recetas)      | Sitio web de recetas con HTML, CSS, JavaScript y XML.                                                                                                                                                                   | Desarrollo completo                                                                      |
+- **Tlahtolli** — videojuego de aventura y sigilo sobre leyendas mexicanas (Godot 4.7). Desarrollo principal. Jugar en itch.io
+- **MolecuLab 3D** — laboratorio virtual de química en 3D (JavaScript y Three.js).
+- **ScrumFlow** — plataforma de gestión de proyectos Scrum (Node.js y PostgreSQL).
+- **Bitácora de viajes** — aplicación web colaborativa para planear viajes (Spring Boot y MySQL).
+- **Sistema de reservas de hotel** — base de datos en PostgreSQL con más de 25,000 registros.
+- **Web de Recetas** — sitio web con HTML, CSS, JavaScript y XML.
+
+**[Ver todos los proyectos y colaboraciones con detalle](proyectos.md)**
 
 ## Tecnologías y herramientas
 
