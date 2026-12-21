@@ -1,7 +1,6 @@
 # ¡Hola! 🤙
 
 <img src= "https://i.pinimg.com/736x/99/f0/07/99f007da85d0a7d1915e562c06b1b5e8.jpg" width="80" style="display: block; margin: 0 auto;">
-.
 
 Soy Citlaly Morales Viveros estudiante de la **Licenciatura en Ingeniería en Sistemas y Tecnologías de la Información** en la **Universidad Veracruzana**. Me gusta construir cosas que la gente pueda usar: videojuegos, aplicaciones web, herramientas educativas y sistemas con bases de datos bien pensadas.
 
